@@ -1,6 +1,6 @@
 {
-  "versionCode": 251,
+  "versionCode": 252,
   "versionName": "22.0",
-  "notes": "优化批量确认窗口的首次显示，剪贴板与唤醒锁操作增加确认步骤。增强各主题深浅模式下的应用状态对比。",
+  "notes": "当前已是最新版本。\n\nCandyTools 暂时更新至此，感谢大家的支持与使用。\n\n如果你有好的想法或功能建议，欢迎加入交流群一起讨论。实用且可行的建议，我会在后续版本中逐步采纳。\n\n愿你的三星，越来越好用。🍬",
   "url": "https://github.com/apigcat/CandyTools/releases/latest"
 }
