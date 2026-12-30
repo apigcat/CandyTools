@@ -1,6 +1,0 @@
-{
-  "versionCode": 239,
-  "versionName": "21.6",
-  "notes": "恢复已卸载记录显示，修复手动选择备份文件后的读取和提示，避免重复卸载。",
-  "url": "https://github.com/apigcat/CandyTools/releases/latest"
-}
