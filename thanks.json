@@ -3,8 +3,8 @@
   "description": "感谢每一份心意，哪怕只是一颗糖。",
   "emptyMessage": "感谢每一位支持 CandyTools 的小伙伴。",
   "supporters": [
-    {"id":"001","name":"啊猪喵","date":"2027-01-02","message":"微信赞赏 20 元"}
-    // ,{"id":"002","name":"填写昵称","date":"","message":""}
+    {"id":"001","name":"啊猪喵","date":"2027-01-02","message":"微信赞赏 20 元"},
+    {"id":"002","name":"HAN","date":"2027-01-02","message":"微信赞赏 10 元"}
     // ,{"id":"003","name":"填写昵称","date":"","message":""}
     // ,{"id":"004","name":"填写昵称","date":"","message":""}
     // ,{"id":"005","name":"填写昵称","date":"","message":""}
